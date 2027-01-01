@@ -1,0 +1,13 @@
+{
+  "asset": "HASHWALL.MANIFESTO",
+  "name": "HASHWALL.MANIFESTO",
+  "description": "<p>Proof of Real. The HASHWALL Manifesto. The first file on XChain, action 152858.</p><p>SHA-256 909b90a322711ca54bf71b0a7964457b7a8952ee0ee6c22a5befe1df32e25b6f</p>",
+  "images": [
+    {
+      "type": "large",
+      "name": "HASHWALL.MANIFESTO",
+      "data": "https://raw.githubusercontent.com/Arvik78/Card-Jsons-/main/HASHWALL.MANIFESTO.png"
+    }
+  ],
+  "pgpsig": "Arvik"
+}
