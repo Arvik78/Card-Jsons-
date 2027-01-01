@@ -1,0 +1,18 @@
+{
+  "asset": "XCHAINISHERE",
+  "name": "XCHAINISHERE",
+  "description": "<p>It's Time</p>",
+  "images": [
+    {
+      "type": "large",
+      "name": "XCHAINISHERE",
+      "data": "https://arweave.net/rFj21xzMl8Am66iXHMQGJgkVZdo7xukECSdWhdg5Ckc"
+    },
+    {
+      "type": "icon",
+      "name": "icon",
+      "data": "https://arweave.net/9E6-wnj4ZXJxTisz5X5xFKCq9ShSEJICmgihjUxNpFY"
+    }
+  ],
+  "pgpsig": "Arvik"
+}
