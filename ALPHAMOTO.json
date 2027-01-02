@@ -1,0 +1,19 @@
+{
+  "asset": "ALPHAMOTO",
+  "name": "ALPHAMOTO",
+  "description": "Satoshi proved money doesn't need a master.<br>Dankest proved tokens don't need a middleman.<br>XChain is the handshake between the two.",
+  "images": [
+    {
+      "type": "large",
+      "name": "ALPHAMOTO",
+      "data": "https://raw.githubusercontent.com/Arvik78/Card-Jsons-/main/ALPHAMOTO.jpg"
+    },
+    {
+      "type": "icon",
+      "size": "256x256",
+      "name": "icon",
+      "data": "https://raw.githubusercontent.com/Arvik78/Card-Jsons-/main/ALPHAMOTO_icon.png"
+    }
+  ],
+  "pgpsig": "Arvik"
+}
